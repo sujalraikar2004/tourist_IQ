@@ -1,0 +1,327 @@
+{
+  "incidents": {
+    "INC-T-101-1796362558": {
+      "incident_id": "INC-T-101-1796362558",
+      "tourist_id": "T-101",
+      "tourist_name": "Aarav Sharma",
+      "type": "SOS_EMERGENCY",
+      "severity": "CRITICAL",
+      "risk_score": 100.0,
+      "status": "RESOLVED",
+      "location": {
+        "lat": 17.670061,
+        "lon": 73.706092
+      },
+      "created_at": 1796362558.760394,
+      "updated_at": 1796362428.830349,
+      "assigned_unit_id": "UNIT-RANGER-04",
+      "evidence_breakdown": {
+        "tourist_id": "T-101",
+        "timestamp": 1796362613.760394,
+        "is_sos": true,
+        "route_deviation_meters": 0.0,
+        "deviation_severity": "LOW",
+        "inactivity_minutes": 0.0,
+        "inactivity_severity": "NONE",
+        "active_geofences": [
+          "Dense Forest & Wildlife Zone (Vasota Core)"
+        ],
+        "entered_danger_zone": true,
+        "entered_restricted_zone": false,
+        "entered_caution_zone": false,
+        "weather_hazards": [
+          {
+            "zone": "Dense Forest & Wildlife Zone (Vasota Core)",
+            "hazard": "heavy_rain"
+          }
+        ],
+        "signal_delay_seconds": 0.0,
+        "signal_status": "NORMAL",
+        "last_movement_timestamp": 1796362613.760394
+      },
+      "notes": [
+        "Auto-flagged: Immediate SOS distress button triggered by tourist",
+        "[DISPATCH-HQ-01] Acknowledged by Control Room",
+        "[DISPATCH-HQ-01] Assigned unit Koyna Wildlife Sanctuary Forest Patrol Bravo (RANGER)",
+        "[DISPATCH-HQ-01] Team en route. Estimated arrival in 12 mins.",
+        "[DISPATCH-HQ-01 - Resolution] fuck u"
+      ],
+      "timeline": [
+        {
+          "timestamp": 1796362558.760394,
+          "action": "INCIDENT_TRIGGERED",
+          "actor": "SAFETY_ENGINE",
+          "from_status": null,
+          "to_status": "NEW",
+          "severity": "CRITICAL",
+          "risk_score": 100.0,
+          "reason": "Immediate SOS distress button triggered by tourist"
+        },
+        {
+          "timestamp": 1796362419.6809864,
+          "action": "ACKNOWLEDGED",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "NEW",
+          "to_status": "ACKNOWLEDGED",
+          "note": "Acknowledged by Control Room"
+        },
+        {
+          "timestamp": 1796362421.7155106,
+          "action": "UNIT_ASSIGNED",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "ACKNOWLEDGED",
+          "to_status": "TEAM_ASSIGNED",
+          "unit_id": "UNIT-RANGER-04",
+          "unit_name": "Koyna Wildlife Sanctuary Forest Patrol Bravo"
+        },
+        {
+          "timestamp": 1796362423.37023,
+          "action": "UNIT_EN_ROUTE",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "TEAM_ASSIGNED",
+          "to_status": "RESPONDING",
+          "eta_minutes": 12
+        },
+        {
+          "timestamp": 1796362428.830349,
+          "action": "INCIDENT_RESOLVED",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "RESPONDING",
+          "to_status": "RESOLVED",
+          "resolution": "fuck u"
+        }
+      ]
+    },
+    "INC-GUIDE-T-101-1796362945": {
+      "incident_id": "INC-GUIDE-T-101-1796362945",
+      "tourist_id": "T-101",
+      "tourist_name": "Aarav Sharma",
+      "type": "ASSISTANCE_REQUEST",
+      "severity": "MEDIUM",
+      "risk_score": 45.0,
+      "status": "RESOLVED",
+      "location": {
+        "lat": 17.671784,
+        "lon": 73.715235
+      },
+      "created_at": 1796362945.760394,
+      "updated_at": 1796362599.4631333,
+      "assigned_unit_id": null,
+      "evidence_breakdown": {
+        "request_type": "TRAIL_GUIDANCE",
+        "tourist_message": "Unsure of route markers near Vasota Fort. Requesting trail guidance.",
+        "inactivity_minutes": 0.0,
+        "deviation_meters": 0.0,
+        "risk_level": "MEDIUM",
+        "recommended_actions": [
+          "Transmit trail waypoint guidance to tourist device",
+          "Radio nearest forest guard squad for advisory check"
+        ]
+      },
+      "notes": [
+        "[TOURIST APP GUIDANCE REQUEST]: Unsure of route markers near Vasota Fort. Requesting trail guidance.",
+        "[TOURIST_COMPANION - Resolution] Tourist confirmed safe on trail: I am safe and on the marked trail."
+      ],
+      "timeline": [
+        {
+          "timestamp": 1796362945.760394,
+          "action": "GUIDANCE_REQUESTED",
+          "actor": "TOURIST_COMPANION",
+          "from_status": null,
+          "to_status": "NEW",
+          "severity": "MEDIUM",
+          "risk_score": 45.0,
+          "reason": "Tourist tapped Need Guidance: Unsure of route markers near Vasota Fort. Requesting trail guidance."
+        },
+        {
+          "timestamp": 1796362599.4631333,
+          "action": "INCIDENT_RESOLVED",
+          "actor": "TOURIST_COMPANION",
+          "from_status": "NEW",
+          "to_status": "RESOLVED",
+          "resolution": "Tourist confirmed safe on trail: I am safe and on the marked trail."
+        }
+      ]
+    },
+    "INC-GUIDE-T-101-1796362970": {
+      "incident_id": "INC-GUIDE-T-101-1796362970",
+      "tourist_id": "T-101",
+      "tourist_name": "Aarav Sharma",
+      "type": "ASSISTANCE_REQUEST",
+      "severity": "MEDIUM",
+      "risk_score": 45.0,
+      "status": "RESOLVED",
+      "location": {
+        "lat": 17.670865,
+        "lon": 73.708041
+      },
+      "created_at": 1796362970.602418,
+      "updated_at": 1796363157.9134154,
+      "assigned_unit_id": null,
+      "evidence_breakdown": {
+        "request_type": "TRAIL_GUIDANCE",
+        "tourist_message": "Unsure of route markers near Vasota Fort. Requesting trail guidance.",
+        "inactivity_minutes": 0.0,
+        "deviation_meters": 0.0,
+        "risk_level": "MEDIUM",
+        "recommended_actions": [
+          "Transmit trail waypoint guidance to tourist device",
+          "Radio nearest forest guard squad for advisory check"
+        ]
+      },
+      "notes": [
+        "[TOURIST APP GUIDANCE REQUEST]: Unsure of route markers near Vasota Fort. Requesting trail guidance.",
+        "[TOURIST_COMPANION - Resolution] Tourist confirmed safe on trail: I am safe and on the marked trail."
+      ],
+      "timeline": [
+        {
+          "timestamp": 1796362970.602418,
+          "action": "GUIDANCE_REQUESTED",
+          "actor": "TOURIST_COMPANION",
+          "from_status": null,
+          "to_status": "NEW",
+          "severity": "MEDIUM",
+          "risk_score": 45.0,
+          "reason": "Tourist tapped Need Guidance: Unsure of route markers near Vasota Fort. Requesting trail guidance."
+        },
+        {
+          "timestamp": 1796363157.9134154,
+          "action": "INCIDENT_RESOLVED",
+          "actor": "TOURIST_COMPANION",
+          "from_status": "NEW",
+          "to_status": "RESOLVED",
+          "resolution": "Tourist confirmed safe on trail: I am safe and on the marked trail."
+        }
+      ]
+    },
+    "INC-T-101-1796363598": {
+      "incident_id": "INC-T-101-1796363598",
+      "tourist_id": "T-101",
+      "tourist_name": "Aarav Sharma",
+      "type": "SOS_EMERGENCY",
+      "severity": "CRITICAL",
+      "risk_score": 100.0,
+      "status": "RESPONDING",
+      "location": {
+        "lat": 17.67026,
+        "lon": 73.706498
+      },
+      "created_at": 1796363598.602418,
+      "updated_at": 1796363345.0763733,
+      "assigned_unit_id": "UNIT-RANGER-04",
+      "evidence_breakdown": {
+        "tourist_id": "T-101",
+        "timestamp": 1796363644.602418,
+        "is_sos": true,
+        "route_deviation_meters": 0.0,
+        "deviation_severity": "LOW",
+        "inactivity_minutes": 0.0,
+        "inactivity_severity": "NONE",
+        "active_geofences": [
+          "Dense Forest & Wildlife Zone (Vasota Core)"
+        ],
+        "entered_danger_zone": true,
+        "entered_restricted_zone": false,
+        "entered_caution_zone": false,
+        "weather_hazards": [
+          {
+            "zone": "Dense Forest & Wildlife Zone (Vasota Core)",
+            "hazard": "heavy_rain"
+          }
+        ],
+        "signal_delay_seconds": 0.0,
+        "signal_status": "NORMAL",
+        "last_movement_timestamp": 1796363644.602418
+      },
+      "notes": [
+        "Auto-flagged: Immediate SOS distress button triggered by tourist",
+        "[DISPATCH-HQ-01] Acknowledged by Control Room",
+        "[DISPATCH-HQ-01] Assigned unit Koyna Wildlife Sanctuary Forest Patrol Bravo (RANGER)",
+        "[DISPATCH-HQ-01] Team en route. Estimated arrival in 12 mins."
+      ],
+      "timeline": [
+        {
+          "timestamp": 1796363598.602418,
+          "action": "INCIDENT_TRIGGERED",
+          "actor": "SAFETY_ENGINE",
+          "from_status": null,
+          "to_status": "NEW",
+          "severity": "CRITICAL",
+          "risk_score": 100.0,
+          "reason": "Immediate SOS distress button triggered by tourist"
+        },
+        {
+          "timestamp": 1796363338.7478924,
+          "action": "ACKNOWLEDGED",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "NEW",
+          "to_status": "ACKNOWLEDGED",
+          "note": "Acknowledged by Control Room"
+        },
+        {
+          "timestamp": 1796363343.0088985,
+          "action": "UNIT_ASSIGNED",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "ACKNOWLEDGED",
+          "to_status": "TEAM_ASSIGNED",
+          "unit_id": "UNIT-RANGER-04",
+          "unit_name": "Koyna Wildlife Sanctuary Forest Patrol Bravo"
+        },
+        {
+          "timestamp": 1796363345.0763733,
+          "action": "UNIT_EN_ROUTE",
+          "actor": "DISPATCH-HQ-01",
+          "from_status": "TEAM_ASSIGNED",
+          "to_status": "RESPONDING",
+          "eta_minutes": 12
+        }
+      ]
+    }
+  },
+  "response_units": {
+    "UNIT-RESCUE-01": {
+      "unit_id": "UNIT-RESCUE-01",
+      "name": "Sahyadri Mountain Rescue Squad Alpha",
+      "type": "MOUNTAIN_RESCUE",
+      "current_location": {
+        "lat": 17.671,
+        "lon": 73.716
+      },
+      "status": "AVAILABLE",
+      "assigned_incident_id": null
+    },
+    "UNIT-POLICE-02": {
+      "unit_id": "UNIT-POLICE-02",
+      "name": "Satara Rural Police Quick Reaction Unit",
+      "type": "POLICE",
+      "current_location": {
+        "lat": 17.7265,
+        "lon": 73.747
+      },
+      "status": "AVAILABLE",
+      "assigned_incident_id": null
+    },
+    "UNIT-MED-03": {
+      "unit_id": "UNIT-MED-03",
+      "name": "Koyna Backwaters Boat Ambulance Med-1",
+      "type": "MEDICAL",
+      "current_location": {
+        "lat": 17.7275,
+        "lon": 73.7465
+      },
+      "status": "AVAILABLE",
+      "assigned_incident_id": null
+    },
+    "UNIT-RANGER-04": {
+      "unit_id": "UNIT-RANGER-04",
+      "name": "Koyna Wildlife Sanctuary Forest Patrol Bravo",
+      "type": "RANGER",
+      "current_location": {
+        "lat": 17.668,
+        "lon": 73.705
+      },
+      "status": "ON_SCENE",
+      "assigned_incident_id": "INC-T-101-1796363598"
+    }
+  }
+}
